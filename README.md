@@ -15,3 +15,15 @@ Follow these steps to **set up** the project locally:
 1. **Clone the repository:**
    ```bash
    git clone [https://github.com/ma0106/Technical-Documentation-Bug-Tracking.git](https://github.com/ma0106/Technical-Documentation-Bug-Tracking.git)
+   
+cd Technical-Documentation-Bug-Tracking
+
+javac JuegoMemoria.java
+
+java JuegoMemoria
+
+1. Click on any gray card to reveal its hidden color.
+2. Select a second card to find the matching pair.
+3. If the colors match, the cards will disappear from the board.
+4. If they don't match, they will flip back after a 700ms delay.
+5. The game tracks your total attempts at the top of the window.
