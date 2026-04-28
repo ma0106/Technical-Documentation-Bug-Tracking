@@ -15,12 +15,15 @@ Follow these steps to **set up** the project locally:
 1. **Clone the repository:**
    ```bash
    git clone [https://github.com/ma0106/Technical-Documentation-Bug-Tracking.git](https://github.com/ma0106/Technical-Documentation-Bug-Tracking.git)
-   
-cd Technical-Documentation-Bug-Tracking
-
-javac JuegoMemoria.java
-
-java JuegoMemoria
+2. Navigate to the project folder:
+   ```bash
+   cd Technical-Documentation-Bug-Tracking
+3. Compile the source code:
+   ```bash
+    javac JuegoMemoria.java
+4. To run the application and start playing, execute the following command in your terminal:
+   ```bash
+   java JuegoMemoria
 
 1. Click on any gray card to reveal its hidden color.
 2. Select a second card to find the matching pair.
