@@ -30,3 +30,34 @@ Follow these steps to **set up** the project locally:
 3. If the colors match, the cards will disappear from the board.
 4. If they don't match, they will flip back after a 700ms delay.
 5. The game tracks your total attempts at the top of the window.
+
+
+---
+🐞 Bug Report (Jira Ticket Example)
+Ticket ID: MEM-01
+
+Summary: UI freezes when clicking cards rapidly during the timer delay.
+
+Description:
+While testing the application, I ran into a critical issue. If a user clicks multiple cards before the previous pair validation finishes (during the 700ms pause), the logic breaks down. The system fails to reset the selection variables, preventing further gameplay.
+
+Steps to Reproduce:
+
+Set up the environment and launch the application.
+
+Click the first card to reveal the color.
+
+Click the second card.
+
+Immediately click a third card before the Timer triggers the card reset.
+
+Expected Result:
+The application should ignore any clicks while the validation timer is active.
+
+Actual Result:
+The internal logic becomes unresponsive, and the user is unable to continue clicking cards.
+
+Severity: Critical
+
+Status: Open
+---
